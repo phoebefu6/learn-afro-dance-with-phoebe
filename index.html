@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- social:start -->
+<meta name="description" content="Six illustrated theory sessions on Afro dance for complete beginners: many countries and many dances, bell patterns, feet and shoulders in two rhythms, azonto, zanku and gwara gwara with their homes, a two-rhythm lab, and wedding manners. Free, by Phoebe Fu.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Learn with Phoebe">
+<meta property="og:title" content="Learn Afro Dance with Phoebe">
+<meta property="og:description" content="Many places, two rhythms, the body, the steps and the party. Afro dance explained for people who have never danced it.">
+<meta property="og:url" content="https://phoebefu6.github.io/learn-afro-dance-with-phoebe/">
+<meta property="og:image" content="https://phoebefu6.github.io/learn-afro-dance-with-phoebe/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Learn Afro Dance with Phoebe">
+<meta name="twitter:description" content="Many places, two rhythms, the body, the steps and the party.">
+<meta name="twitter:image" content="https://phoebefu6.github.io/learn-afro-dance-with-phoebe/assets/og-cover.png">
+<!-- social:end -->
+<title>Learn Afro Dance with Phoebe</title>
+<link rel="stylesheet" href="assets/style.css?v=1">
+<style>
+
+  .stats-row { display: flex; gap: 2.4rem; margin-top: 1.5rem; flex-wrap: wrap; }
+  .stat b { display: block; font-size: 2.1rem; font-weight: 800; line-height: 1.05; font-variant-numeric: tabular-nums; }
+  .stat span { font-size: .72rem; opacity: 1; text-transform: uppercase; letter-spacing: .09em; font-weight: 600; }
+
+  .course-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+  .course-card {
+    border: 1px solid var(--hairline);
+    border-top: 4px solid var(--diff, var(--indigo));
+    border-radius: var(--radius);
+    padding: 1.2rem 1.3rem 1.1rem;
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+    text-decoration: none;
+    color: var(--ink);
+    background: #fff;
+    transition: box-shadow .15s ease, border-color .15s ease, transform .15s ease;
+    position: relative;
+  }
+  .course-card:hover { border-color: var(--indigo-soft); border-top-color: var(--diff, var(--indigo)); box-shadow: 0 8px 28px rgba(var(--shadow-rgb),.16); transform: translateY(-3px); }
+  .course-card .cicon { font-size: 1.7rem; line-height: 1; }
+  .course-card .cnum { font-size: .72rem; font-weight: 700; color: var(--indigo); text-transform: uppercase; letter-spacing: .1em; }
+  .course-card h3 { font-size: 1.05rem; font-weight: 800; line-height: 1.3; }
+  .course-card p { font-size: .85rem; color: var(--muted); flex: 1; }
+  .course-card .meta { display: flex; gap: .4rem; flex-wrap: wrap; }
+
+  .diff-legend { display: flex; gap: 1rem; margin-top: 1.6rem; font-size: .74rem; color: var(--muted); font-weight: 600; flex-wrap: wrap; }
+  .diff-legend i { display: inline-block; width: .85rem; height: .35rem; border-radius: 999px; margin-right: .35rem; vertical-align: middle; }
+
+  .paths { margin-top: 2.6rem; }
+  .paths h2 { font-size: 1.3rem; font-weight: 800; margin-bottom: .3rem; }
+  .paths .plede { color: var(--muted); font-size: .92rem; margin-bottom: .8rem; }
+  .path { display: flex; gap: .55rem; align-items: center; padding: .75rem 0; border-bottom: .5px solid var(--hairline); flex-wrap: wrap; }
+  .path:last-child { border-bottom: none; }
+  .path b { min-width: 15.5rem; font-size: .9rem; }
+  .path .pstep { background: var(--indigo-50); color: var(--indigo-deep); border-radius: 999px; padding: .16rem .68rem; font-weight: 700; font-size: .8rem; text-decoration: none; transition: all .12s ease; }
+  .path .pstep:hover { background: var(--indigo); color: #fff; }
+  .path .parr { color: var(--muted); font-weight: 700; }
+
+  .mm-section { margin-top: 1.6rem; }
+  .mm-section h2 { font-size: 1.3rem; font-weight: 800; margin-bottom: .2rem; }
+  .mm-section .mm-lede { color: var(--muted); font-size: .92rem; margin-bottom: .4rem; }
+  .mm-wrap { border: 1px solid var(--hairline); border-radius: var(--radius); background: linear-gradient(180deg,#fff,var(--indigo-50)); padding: .6rem; overflow-x: auto; }
+  .mm-svg { width: 100%; height: auto; display: block; max-width: 60rem; margin: 0 auto; min-width: 34rem; }
+  .mm-link { cursor: pointer; text-decoration: none; }
+  .mm-node rect { transition: opacity .15s ease, filter .15s ease; }
+  .mm-node text { pointer-events: none; }
+  .mm-link:hover .mm-node rect { filter: brightness(1.06); }
+  .mm-edge { transition: opacity .15s ease; }
+
+  .not-this { border: 1px solid var(--hairline); border-left: 4px solid var(--clay); border-radius: var(--radius); background: #fff; padding: 1.1rem 1.3rem; margin-top: 1.2rem; }
+  .not-this h3 { font-size: .95rem; font-weight: 800; margin-bottom: .5rem; }
+</style>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <div class="eyebrow">Learn with Phoebe · Dance</div>
+    <h1>Learn <span class="accent">Afro Dance</span> with Phoebe</h1>
+    <p class="sub">A bell plays one rhythm, a drum plays another, and somebody's aunt is calmly dancing both. Six illustrated sessions on the theory of Afro dance for people who have never danced it: which dance comes from which country, what the bell is doing, how feet and shoulders share the work, and how to be a good guest. Always name the place.</p>
+    <div class="stats-row">
+      <div class="stat"><b data-count="6">6</b><span>sessions</span></div>
+      <div class="stat"><b data-count="12">12</b><span>dances by name</span></div>
+      <div class="stat"><b data-count="6">6</b><span>countries named</span></div>
+      <div class="stat"><b data-count="2">2</b><span>rhythms, one body</span></div>
+      <div class="stat"><b data-count="45">45</b><span>min per session</span></div>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="section">
+    <div style="margin-top:28px;border:1px solid var(--hairline);border-radius:var(--radius);background:var(--indigo-50);padding:18px 18px 10px"><svg viewBox="0 0 980 216" role="img" aria-label="Seven dancers in a row, each in a pose from a different dance: azonto, shaku shaku, zanku, gwara gwara, gumboot, kuduro and ndombolo" style="width:100%;display:block"><g fill="none" stroke="#1F2A18" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(14 8) scale(1.1)"><path d="M8 153 H112" stroke="#DDEDD4" stroke-width="2"/><path d="M53.0 92.0 L29.4 116.5 L46.0 145.0" stroke="#1F2A18" stroke-width="12.4"/><path d="M53.0 92.0 L29.4 116.5 L46.0 145.0" stroke="#D0EFBD" stroke-width="9"/><path d="M50.0 142.0 h-8 q-5 1 -6 7 h14 z" fill="#FFFFFF" stroke-width="1.6"/><path d="M67.0 92.0 L94.2 112.4 L82.0 143.0" stroke="#1F2A18" stroke-width="12.4"/><path d="M67.0 92.0 L94.2 112.4 L82.0 143.0" stroke="#D0EFBD" stroke-width="9"/><path d="M78.0 140.0 h8 q5 1 6 7 h-14 z" fill="#FFFFFF" stroke-width="1.6" transform="rotate(28 82.0 143.0)"/><path d="M49.7 48.9 L77.6 51.4 L67.0 92.0 L53.0 92.0 Z" stroke="#1F2A18" stroke-width="11.4" fill="#2E7D00"/><path d="M49.7 48.9 L77.6 51.4 L67.0 92.0 L53.0 92.0 Z" fill="#2E7D00" stroke="#2E7D00" stroke-width="8"/><circle cx="67.1" cy="33.2" r="10.5" fill="#6B4226" stroke-width="1.7"/><path d="M56.6 30.2 C53.6 11.2 80.6 11.2 77.6 30.2 Z" fill="#B03A00" stroke-width="1.7"/><path d="M57.6 25.2 Q67.1 19.2 76.6 25.2" stroke-width="1.7"/><path d="M49.7 48.9 L28.9 46.1 L45.0 58.0" stroke="#1F2A18" stroke-width="10.4"/><path d="M49.7 48.9 L28.9 46.1 L45.0 58.0" stroke="#2E7D00" stroke-width="7"/><circle cx="45.0" cy="58.0" r="4" fill="#6B4226" stroke-width="1.5"/><path d="M77.6 51.4 L86.3 70.5 L75.0 54.0" stroke="#1F2A18" stroke-width="10.4"/><path d="M77.6 51.4 L86.3 70.5 L75.0 54.0" stroke="#2E7D00" stroke-width="7"/><circle cx="75.0" cy="54.0" r="4" fill="#6B4226" stroke-width="1.5"/></g></g><text x="80" y="202" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="700" fill="#1D5000">Azonto</text><g fill="none" stroke="#1F2A18" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(152 8) scale(1.1)"><path d="M8 153 H112" stroke="#DDEDD4" stroke-width="2"/><path d="M53.0 96.0 L23.9 113.6 L34.0 145.0" stroke="#1F2A18" stroke-width="12.4"/><path d="M53.0 96.0 L23.9 113.6 L34.0 145.0" stroke="#ECD2C6" stroke-width="9"/><path d="M38.0 142.0 h-8 q-5 1 -6 7 h14 z" fill="#FFFFFF" stroke-width="1.6"/><path d="M67.0 96.0 L96.1 113.6 L86.0 145.0" stroke="#1F2A18" stroke-width="12.4"/><path d="M67.0 96.0 L96.1 113.6 L86.0 145.0" stroke="#ECD2C6" stroke-width="9"/><path d="M82.0 142.0 h8 q5 1 6 7 h-14 z" fill="#FFFFFF" stroke-width="1.6"/><path d="M46.0 54.0 L74.0 54.0 L67.0 96.0 L53.0 96.0 Z" stroke="#1F2A18" stroke-width="11.4" fill="#B03A00"/><path d="M46.0 54.0 L74.0 54.0 L67.0 96.0 L53.0 96.0 Z" fill="#B03A00" stroke="#B03A00" stroke-width="8"/><circle cx="60.0" cy="37.0" r="10.5" fill="#6B4226" stroke-width="1.7"/><path d="M49.5 34.0 C46.5 15.0 73.5 15.0 70.5 34.0 Z" fill="#2E7D00" stroke-width="1.7"/><path d="M50.5 29.0 Q60.0 23.0 69.5 29.0" stroke-width="1.7"/><path d="M46.0 54.0 L59.7 69.9 L78.0 78.0" stroke="#1F2A18" stroke-width="10.4"/><path d="M46.0 54.0 L59.7 69.9 L78.0 78.0" stroke="#B03A00" stroke-width="7"/><circle cx="78.0" cy="78.0" r="4" fill="#6B4226" stroke-width="1.5"/><path d="M74.0 54.0 L60.3 69.9 L42.0 78.0" stroke="#1F2A18" stroke-width="10.4"/><path d="M74.0 54.0 L60.3 69.9 L42.0 78.0" stroke="#B03A00" stroke-width="7"/><circle cx="42.0" cy="78.0" r="4" fill="#6B4226" stroke-width="1.5"/></g></g><text x="218" y="202" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="700" fill="#1D5000">Shaku shaku</text><g fill="none" stroke="#1F2A18" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(290 8) scale(1.1)"><path d="M8 153 H112" stroke="#DDEDD4" stroke-width="2"/><path d="M39.8 47.2 L45.2 67.4 L26.0 62.0" stroke="#1F2A18" stroke-width="10.4"/><path d="M39.8 47.2 L45.2 67.4 L26.0 62.0" stroke="#2E7D00" stroke-width="7"/><circle cx="26.0" cy="62.0" r="4" fill="#6B4226" stroke-width="1.5"/><path d="M48.0 88.0 L64.5 117.7 L46.0 145.0" stroke="#1F2A18" stroke-width="12.4"/><path d="M48.0 88.0 L64.5 117.7 L46.0 145.0" stroke="#D0EFBD" stroke-width="9"/><path d="M42.0 142.0 h8 q5 1 6 7 h-14 z" fill="#FFFFFF" stroke-width="1.6"/><path d="M52.0 88.0 L85.6 82.6 L104.0 110.0" stroke="#1F2A18" stroke-width="12.4"/><path d="M52.0 88.0 L85.6 82.6 L104.0 110.0" stroke="#D0EFBD" stroke-width="9"/><path d="M100.0 107.0 h8 q5 1 6 7 h-14 z" fill="#FFFFFF" stroke-width="1.6" transform="rotate(-25 104.0 110.0)"/><path d="M39.8 47.2 L45.7 46.1 L52.0 88.0 L48.0 88.0 Z" stroke="#1F2A18" stroke-width="16.4" fill="#2E7D00"/><path d="M39.8 47.2 L45.7 46.1 L52.0 88.0 L48.0 88.0 Z" fill="#2E7D00" stroke="#2E7D00" stroke-width="13"/><circle cx="41.8" cy="29.9" r="10.5" fill="#6B4226" stroke-width="1.7"/><path d="M31.3 26.9 C28.3 7.9 55.3 7.9 52.3 26.9 Z" fill="#B03A00" stroke-width="1.7"/><path d="M32.3 21.9 Q41.8 15.9 51.3 21.9" stroke-width="1.7"/><path d="M45.7 46.1 L51.9 66.2 L66.0 52.0" stroke="#1F2A18" stroke-width="10.4"/><path d="M45.7 46.1 L51.9 66.2 L66.0 52.0" stroke="#2E7D00" stroke-width="7"/><circle cx="66.0" cy="52.0" r="4" fill="#6B4226" stroke-width="1.5"/></g></g><text x="356" y="202" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="700" fill="#1D5000">Zanku</text><g fill="none" stroke="#1F2A18" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(428 8) scale(1.1)"><path d="M8 153 H112" stroke="#DDEDD4" stroke-width="2"/><path d="M51.0 88.0 L30.3 115.0 L44.0 145.0" stroke="#1F2A18" stroke-width="12.4"/><path d="M51.0 88.0 L30.3 115.0 L44.0 145.0" stroke="#ECD2C6" stroke-width="9"/><path d="M48.0 142.0 h-8 q-5 1 -6 7 h14 z" fill="#FFFFFF" stroke-width="1.6"/><path d="M65.0 88.0 L88.7 112.3 L84.0 145.0" stroke="#1F2A18" stroke-width="12.4"/><path d="M65.0 88.0 L88.7 112.3 L84.0 145.0" stroke="#ECD2C6" stroke-width="9"/><path d="M80.0 142.0 h8 q5 1 6 7 h-14 z" fill="#FFFFFF" stroke-width="1.6"/><path d="M38.3 48.4 L66.0 44.5 L65.0 88.0 L51.0 88.0 Z" stroke="#1F2A18" stroke-width="11.4" fill="#B03A00"/><path d="M38.3 48.4 L66.0 44.5 L65.0 88.0 L51.0 88.0 Z" fill="#B03A00" stroke="#B03A00" stroke-width="8"/><circle cx="49.8" cy="29.6" r="10.5" fill="#6B4226" stroke-width="1.7"/><path d="M39.3 26.6 C36.3 7.6 63.3 7.6 60.3 26.6 Z" fill="#2E7D00" stroke-width="1.7"/><path d="M40.3 21.6 Q49.8 15.6 59.3 21.6" stroke-width="1.7"/><path d="M38.3 48.4 L24.2 63.9 L36.0 80.0" stroke="#1F2A18" stroke-width="10.4"/><path d="M38.3 48.4 L24.2 63.9 L36.0 80.0" stroke="#B03A00" stroke-width="7"/><circle cx="36.0" cy="80.0" r="4" fill="#6B4226" stroke-width="1.5"/><path d="M66.0 44.5 L85.9 51.3 L96.0 34.0" stroke="#1F2A18" stroke-width="10.4"/><path d="M66.0 44.5 L85.9 51.3 L96.0 34.0" stroke="#B03A00" stroke-width="7"/><circle cx="96.0" cy="34.0" r="4" fill="#6B4226" stroke-width="1.5"/></g></g><text x="494" y="202" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="700" fill="#1D5000">Gwara gwara</text><g fill="none" stroke="#1F2A18" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(566 8) scale(1.1)"><path d="M8 153 H112" stroke="#DDEDD4" stroke-width="2"/><path d="M68.1 62.7 L66.3 83.6 L82.0 96.0" stroke="#1F2A18" stroke-width="10.4"/><path d="M68.1 62.7 L66.3 83.6 L82.0 96.0" stroke="#2E7D00" stroke-width="7"/><circle cx="82.0" cy="96.0" r="4" fill="#6B4226" stroke-width="1.5"/><path d="M38.0 94.0 L62.4 117.6 L44.0 145.0" stroke="#1F2A18" stroke-width="12.4"/><path d="M38.0 94.0 L62.4 117.6 L44.0 145.0" stroke="#D0EFBD" stroke-width="9"/><path d="M40.0 142.0 h8 q5 1 6 7 h-14 z" fill="#FFFFFF" stroke-width="1.6"/><path d="M42.0 94.0 L72.9 79.8 L80.0 112.0" stroke="#1F2A18" stroke-width="12.4"/><path d="M42.0 94.0 L72.9 79.8 L80.0 112.0" stroke="#D0EFBD" stroke-width="9"/><path d="M76.0 109.0 h8 q5 1 6 7 h-14 z" fill="#FFFFFF" stroke-width="1.6"/><path d="M68.1 62.7 L72.3 67.0 L42.0 94.0 L38.0 94.0 Z" stroke="#1F2A18" stroke-width="16.4" fill="#2E7D00"/><path d="M68.1 62.7 L72.3 67.0 L42.0 94.0 L38.0 94.0 Z" fill="#2E7D00" stroke="#2E7D00" stroke-width="13"/><circle cx="84.4" cy="49.0" r="10.5" fill="#6B4226" stroke-width="1.7"/><path d="M73.9 46.0 C70.9 27.0 97.9 27.0 94.9 46.0 Z" fill="#B03A00" stroke-width="1.7"/><path d="M74.9 41.0 Q84.4 35.0 93.9 41.0" stroke-width="1.7"/><path d="M72.3 67.0 L62.3 85.4 L76.0 100.0" stroke="#1F2A18" stroke-width="10.4"/><path d="M72.3 67.0 L62.3 85.4 L76.0 100.0" stroke="#2E7D00" stroke-width="7"/><circle cx="76.0" cy="100.0" r="4" fill="#6B4226" stroke-width="1.5"/></g></g><text x="632" y="202" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="700" fill="#1D5000">Gumboot</text><g fill="none" stroke="#1F2A18" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(704 8) scale(1.1)"><path d="M8 153 H112" stroke="#DDEDD4" stroke-width="2"/><path d="M47.0 98.0 L20.0 118.7 L40.0 145.0" stroke="#1F2A18" stroke-width="12.4"/><path d="M47.0 98.0 L20.0 118.7 L40.0 145.0" stroke="#ECD2C6" stroke-width="9"/><path d="M44.0 142.0 h-8 q-5 1 -6 7 h14 z" fill="#FFFFFF" stroke-width="1.6"/><path d="M61.0 98.0 L95.0 97.1 L98.0 130.0" stroke="#1F2A18" stroke-width="12.4"/><path d="M61.0 98.0 L95.0 97.1 L98.0 130.0" stroke="#ECD2C6" stroke-width="9"/><path d="M94.0 127.0 h8 q5 1 6 7 h-14 z" fill="#FFFFFF" stroke-width="1.6" transform="rotate(34 98.0 130.0)"/><path d="M50.6 53.9 L77.7 60.6 L61.0 98.0 L47.0 98.0 Z" stroke="#1F2A18" stroke-width="11.4" fill="#B03A00"/><path d="M50.6 53.9 L77.7 60.6 L61.0 98.0 L47.0 98.0 Z" fill="#B03A00" stroke="#B03A00" stroke-width="8"/><circle cx="68.3" cy="40.8" r="10.5" fill="#6B4226" stroke-width="1.7"/><path d="M57.8 37.8 C54.8 18.8 81.8 18.8 78.8 37.8 Z" fill="#2E7D00" stroke-width="1.7"/><path d="M58.8 32.8 Q68.3 26.8 77.8 32.8" stroke-width="1.7"/><path d="M50.6 53.9 L33.8 41.2 L44.0 24.0" stroke="#1F2A18" stroke-width="10.4"/><path d="M50.6 53.9 L33.8 41.2 L44.0 24.0" stroke="#B03A00" stroke-width="7"/><circle cx="44.0" cy="24.0" r="4" fill="#6B4226" stroke-width="1.5"/><path d="M77.7 60.6 L98.7 60.0 L98.0 80.0" stroke="#1F2A18" stroke-width="10.4"/><path d="M77.7 60.6 L98.7 60.0 L98.0 80.0" stroke="#B03A00" stroke-width="7"/><circle cx="98.0" cy="80.0" r="4" fill="#6B4226" stroke-width="1.5"/></g></g><text x="770" y="202" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="700" fill="#1D5000">Kuduro</text><g fill="none" stroke="#1F2A18" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(842 8) scale(1.1)"><path d="M8 153 H112" stroke="#DDEDD4" stroke-width="2"/><path d="M41.0 100.0 L13.9 120.5 L36.0 145.0" stroke="#1F2A18" stroke-width="12.4"/><path d="M41.0 100.0 L13.9 120.5 L36.0 145.0" stroke="#D0EFBD" stroke-width="9"/><path d="M40.0 142.0 h-8 q-5 1 -6 7 h14 z" fill="#FFFFFF" stroke-width="1.6"/><path d="M55.0 100.0 L86.8 112.1 L84.0 145.0" stroke="#1F2A18" stroke-width="12.4"/><path d="M55.0 100.0 L86.8 112.1 L84.0 145.0" stroke="#D0EFBD" stroke-width="9"/><path d="M80.0 142.0 h8 q5 1 6 7 h-14 z" fill="#FFFFFF" stroke-width="1.6"/><path d="M44.6 55.9 L71.7 62.6 L55.0 100.0 L41.0 100.0 Z" stroke="#1F2A18" stroke-width="11.4" fill="#2E7D00"/><path d="M44.6 55.9 L71.7 62.6 L55.0 100.0 L41.0 100.0 Z" fill="#2E7D00" stroke="#2E7D00" stroke-width="8"/><circle cx="62.3" cy="42.8" r="10.5" fill="#6B4226" stroke-width="1.7"/><path d="M51.8 39.8 C48.8 20.8 75.8 20.8 72.8 39.8 Z" fill="#B03A00" stroke-width="1.7"/><path d="M52.8 34.8 Q62.3 28.8 71.8 34.8" stroke-width="1.7"/><path d="M44.6 55.9 L23.6 54.9 L34.0 72.0" stroke="#1F2A18" stroke-width="10.4"/><path d="M44.6 55.9 L23.6 54.9 L34.0 72.0" stroke="#2E7D00" stroke-width="7"/><circle cx="34.0" cy="72.0" r="4" fill="#6B4226" stroke-width="1.5"/><path d="M71.7 62.6 L91.5 55.5 L84.0 74.0" stroke="#1F2A18" stroke-width="10.4"/><path d="M71.7 62.6 L91.5 55.5 L84.0 74.0" stroke="#2E7D00" stroke-width="7"/><circle cx="84.0" cy="74.0" r="4" fill="#6B4226" stroke-width="1.5"/></g></g><text x="908" y="202" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="700" fill="#1D5000">Ndombolo</text></svg></div>
+  </section>
+  <section class="section">
+    <div class="paths" style="margin-top:0">
+      <h2>The six sessions 🥁 <span style="font-size:.85rem;font-weight:600;color:var(--muted)">· from an invitation to the dance floor</span></h2>
+      <p class="plede">The running case is <strong>Nell, a constructed wedding caterer</strong> who is going to a colleague's Nigerian-Ghanaian wedding in six weeks, as a guest for once. Nell, the couple and the wedding are invented for teaching, and every page says so. The dances, the people and the studies are real.</p>
+      <p class="plede"><strong>Theory, not a dance class.</strong> You will understand what you see and be able to try the basics. A web page cannot see you, so for technique find a teacher from the tradition you like, and go where people dance together.</p>
+    </div>
+    <div class="course-grid">
+      <a class="course-card" href="courses/01-many-places-many-dances.html" style="--diff:#34D399">
+        <span class="cicon">🌍</span>
+        <span class="cnum">Session 1 · foundations</span>
+        <h3>Many places, many dances</h3>
+        <p>There is no single African dance. Afrobeat and Afrobeats, highlife, azonto, kuduro and the plate dance that went round the world, each with a place and a date.</p>
+        <span class="meta"><span class="pill amber">▶ Start here</span></span>
+      </a>
+      <a class="course-card" href="courses/02-more-than-one-rhythm.html" style="--diff:#34D399">
+        <span class="cicon">🔔</span>
+        <span class="cnum">Session 2 · foundations</span>
+        <h3>More than one rhythm</h3>
+        <p>Three against two in your own hands, a seven-stroke bell with many names, the log drum, and what musicians in Mali can hear that others bend.</p>
+        <span class="meta"><span class="pill">both, hand, foot, hand</span></span>
+      </a>
+      <a class="course-card" href="courses/03-how-the-body-moves.html" style="--diff:#34D399">
+        <span class="cicon">🦶</span>
+        <span class="cnum">Session 3 · foundations</span>
+        <h3>How the body moves</h3>
+        <p>Feet that keep the beat, shoulders that answer the bell, the azonto foot from above, and why one jumping dance spoils a famous generalisation.</p>
+        <span class="meta"><span class="pill">one keeps, one talks</span></span>
+      </a>
+      <a class="course-card" href="courses/04-steps-and-where-they-live.html" style="--diff:#FBBF24">
+        <span class="cicon">📍</span>
+        <span class="cnum">Session 4 · core</span>
+        <h3>Steps and where they live</h3>
+        <p>Azonto, kpanlogo, shaku shaku, zanku, etighi, shoki, gwara gwara, pantsula, gumboot, kuduro, ndombolo and coupé-décalé: what each looks like and whose it is.</p>
+        <span class="meta"><span class="pill">drawn, named, placed</span></span>
+      </a>
+      <a class="course-card" href="courses/05-the-two-rhythm-lab.html" style="--diff:#F87171">
+        <span class="cicon">🎛️</span>
+        <span class="cnum">Session 5 · lab night</span>
+        <h3>The two-rhythm lab</h3>
+        <p>Put one rhythm in the feet and another in the shoulders, see where they land together, then rotate the bell and watch an easy pattern become a new problem.</p>
+        <span class="meta"><span class="pill amber">★ the lab</span></span>
+      </a>
+      <a class="course-card" href="courses/06-names-credit-and-respect.html" style="--diff:#FB923C">
+        <span class="cicon">💌</span>
+        <span class="cnum">Session 6 · deeper</span>
+        <h3>Names, credit and respect</h3>
+        <p>When to join the circle, what to wear, what the law says about notes in the air, whose step it is, and a plan that fits in a jacket pocket.</p>
+        <span class="meta"><span class="pill amber">💌 your wedding plan</span></span>
+      </a>
+    </div>
+    <div class="diff-legend">
+      <span><i style="background:#34D399"></i>foundations</span>
+      <span><i style="background:#FBBF24"></i>core</span>
+      <span><i style="background:#FB923C"></i>deeper</span>
+      <span><i style="background:#F87171"></i>lab night</span>
+    </div>
+  </section>
+  <section class="section">
+    <div class="paths" style="margin-top:0">
+      <h2>Your passport 🎫</h2>
+      <p class="plede">Clear all three quiz questions in a session and it gets stamped. Six stamps means you can name a dance and its country, clap three against two, see which part keeps the beat, and join a wedding circle without worrying. Stamps live in this browser only.</p>
+    </div>
+    <div class="pp-strip"></div>
+  </section>
+  <section class="section">
+    <div class="paths">
+      <h2>Choose your path 🗺️</h2>
+      <p class="plede">Three doors into the same party.</p>
+      <div class="path"><b>💌 I am going to a wedding soon</b>
+        <a class="pstep" href="courses/01-many-places-many-dances.html">1</a><span class="parr">→</span>
+        <a class="pstep" href="courses/04-steps-and-where-they-live.html">4</a><span class="parr">→</span>
+        <a class="pstep" href="courses/06-names-credit-and-respect.html">6</a>
+        <span style="font-size:.82rem;color:var(--muted)">the places, the steps, the manners</span>
+      </div>
+      <div class="path"><b>🎛️ I want to feel it first</b>
+        <a class="pstep" href="courses/02-more-than-one-rhythm.html">2</a><span class="parr">→</span>
+        <a class="pstep" href="courses/03-how-the-body-moves.html">3</a><span class="parr">→</span>
+        <a class="pstep" href="courses/05-the-two-rhythm-lab.html">5</a>
+        <span style="font-size:.82rem;color:var(--muted)">hear two rhythms, split the body, play in the lab</span>
+      </div>
+      <div class="path"><b>🌍 The whole circle</b>
+        <a class="pstep" href="courses/01-many-places-many-dances.html">1</a><span class="parr">→</span><a class="pstep" href="courses/02-more-than-one-rhythm.html">2</a><span class="parr">→</span><a class="pstep" href="courses/03-how-the-body-moves.html">3</a><span class="parr">→</span><a class="pstep" href="courses/04-steps-and-where-they-live.html">4</a><span class="parr">→</span><a class="pstep" href="courses/05-the-two-rhythm-lab.html">5</a><span class="parr">→</span><a class="pstep" href="courses/06-names-credit-and-respect.html">6</a>
+        <span style="font-size:.82rem;color:var(--muted)">from no idea to a plan for the day</span>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="paths" style="margin-top:0">
+      <h2>What is certain and what is argued 🧾</h2>
+      <p class="plede">Dance history is passed on by people, so some of it disagrees. Here is how solid each big claim is.</p>
+    </div>
+    <table class="clean">
+      <tr><th>Claim</th><th>Status</th></tr>
+      <tr><td>"African dance is one style"</td><td><strong>Wrong.</strong> Fifty-four countries are members of the United Nations, and each has many dances. Session 1</td></tr>
+      <tr><td>"Afrobeat and Afrobeats are the same"</td><td><strong>Wrong.</strong> Thirty years and a whole band apart. Session 1</td></tr>
+      <tr><td>"The Jerusalema steps are South African"</td><td><strong>Argued.</strong> The song is. The famous video is from Angola, and the roots of the steps are disputed. Session 1</td></tr>
+      <tr><td>"Some people are born with better rhythm"</td><td><strong>Not what a study found.</strong> Each group was best at the rhythms it had lived with. Session 2</td></tr>
+      <tr><td>"African dancers always stay close to the ground"</td><td><strong>Wrong.</strong> One Maasai dance goes straight up. Session 3</td></tr>
+      <tr><td>"We know who invented every step"</td><td><strong>No.</strong> Shoki has three claims, and gwara gwara has one that a lawyer questioned. Sessions 4 and 6</td></tr>
+      <tr><td>"Three even beats over four meet once in each circle"</td><td><strong>Certain.</strong> It is arithmetic. Session 5</td></tr>
+      <tr><td>"Throwing notes at a wedding is harmless"</td><td><strong>Not in Nigeria or Ghana.</strong> Both treat it as an offence. Session 6</td></tr>
+    </table>
+  </section>
+  <section class="section">
+    <div class="not-this">
+      <h3>If you wanted something else 🧭</h3>
+      <table class="clean">
+        <tr><th>If your question is</th><th>Go here instead</th></tr>
+        <tr><td>I want someone to teach me to dance</td><td>a local teacher or studio; ask which country's dances "Afro" means on their timetable</td></tr>
+        <tr><td>What are bounce, rock and isolation?</td><td><a href="https://phoebefu6.github.io/learn-hiphop-dance-with-phoebe/">Hip-hop Dance ↗</a></td></tr>
+        <tr><td>I want gentle movement at home</td><td><a href="https://phoebefu6.github.io/learn-yoga-with-phoebe/">Yoga at Home ↗</a></td></tr>
+        <tr><td>My legs give out before the song does</td><td><a href="https://phoebefu6.github.io/learn-strength-at-home-with-phoebe/">Strength at Home ↗</a></td></tr>
+        <tr><td>Which muscle does what, and how do joints move?</td><td><a href="https://phoebefu6.github.io/learn-yoga-theory-with-phoebe/courses/05-functional-anatomy.html">Yoga Theory, session 5 ↗</a></td></tr>
+        <tr><td><strong>I want to understand what I am watching.</strong></td><td><strong>you are in the right place</strong></td></tr>
+      </table>
+    </div>
+  </section>
+  <section class="section mm-section">
+    <h2>The knowledge map 🧠</h2>
+    <p class="mm-lede">The whole path at a glance - hover a session to spotlight its concepts, click any node to jump in.</p>
+    <div class="mm-wrap"><div id="mindmap"></div></div>
+  </section>
+  <footer class="pagefoot">
+    <span>learn-afro-dance-with-phoebe · by Phoebe Fu &nbsp;·&nbsp; 📚 <a href="https://phoebefu6.github.io/learn-with-phoebe/">Learn with Phoebe ↗</a></span>
+    <span>Neighbours on the shelf: <a href="https://phoebefu6.github.io/learn-hiphop-dance-with-phoebe/">Hip-hop Dance ↗</a> &nbsp;·&nbsp; <a href="https://phoebefu6.github.io/learn-strength-at-home-with-phoebe/">Strength at Home ↗</a> &nbsp;·&nbsp; <a href="https://phoebefu6.github.io/learn-yoga-with-phoebe/">Yoga at Home ↗</a></span>
+  </footer>
+</main>
+<script>
+window.MINDMAP_DATA = {
+ "title": "Afro\nDance",
+ "centerColor": "#1D5000",
+ "sessions": [
+  {
+   "label": "Many places,\nmany dances",
+   "href": "courses/01-many-places-many-dances.html",
+   "color": "#34D399",
+   "concepts": [
+    {
+     "label": "Name the place",
+     "href": "courses/01-many-places-many-dances.html"
+    },
+    {
+     "label": "Afrobeat or Afrobeats",
+     "href": "courses/01-many-places-many-dances.html"
+    },
+    {
+     "label": "The label debate",
+     "href": "courses/01-many-places-many-dances.html"
+    }
+   ]
+  },
+  {
+   "label": "More than\none rhythm",
+   "href": "courses/02-more-than-one-rhythm.html",
+   "color": "#34D399",
+   "concepts": [
+    {
+     "label": "Three against two",
+     "href": "courses/02-more-than-one-rhythm.html"
+    },
+    {
+     "label": "The bell",
+     "href": "courses/02-more-than-one-rhythm.html"
+    },
+    {
+     "label": "Log drum",
+     "href": "courses/02-more-than-one-rhythm.html"
+    }
+   ]
+  },
+  {
+   "label": "How the\nbody moves",
+   "href": "courses/03-how-the-body-moves.html",
+   "color": "#34D399",
+   "concepts": [
+    {
+     "label": "Low or tall",
+     "href": "courses/03-how-the-body-moves.html"
+    },
+    {
+     "label": "Two voices",
+     "href": "courses/03-how-the-body-moves.html"
+    },
+    {
+     "label": "Call and answer",
+     "href": "courses/03-how-the-body-moves.html"
+    }
+   ]
+  },
+  {
+   "label": "Steps and where\nthey live",
+   "href": "courses/04-steps-and-where-they-live.html",
+   "color": "#FBBF24",
+   "concepts": [
+    {
+     "label": "Ghana and Nigeria",
+     "href": "courses/04-steps-and-where-they-live.html"
+    },
+    {
+     "label": "South Africa",
+     "href": "courses/04-steps-and-where-they-live.html"
+    },
+    {
+     "label": "Luanda to Paris",
+     "href": "courses/04-steps-and-where-they-live.html"
+    }
+   ]
+  },
+  {
+   "label": "The two-\nrhythm lab",
+   "href": "courses/05-the-two-rhythm-lab.html",
+   "color": "#F87171",
+   "concepts": [
+    {
+     "label": "Landings",
+     "href": "courses/05-the-two-rhythm-lab.html"
+    },
+    {
+     "label": "The wait",
+     "href": "courses/05-the-two-rhythm-lab.html"
+    },
+    {
+     "label": "Rotate the bell",
+     "href": "courses/05-the-two-rhythm-lab.html"
+    }
+   ]
+  },
+  {
+   "label": "Names, credit\nand respect",
+   "href": "courses/06-names-credit-and-respect.html",
+   "color": "#FB923C",
+   "concepts": [
+    {
+     "label": "Joining in",
+     "href": "courses/06-names-credit-and-respect.html"
+    },
+    {
+     "label": "Money and the law",
+     "href": "courses/06-names-credit-and-respect.html"
+    },
+    {
+     "label": "Say whose step",
+     "href": "courses/06-names-credit-and-respect.html"
+    }
+   ]
+  }
+ ]
+};
+</script>
+<script src="assets/mindmap.js?v=1"></script>
+<script src="assets/app.js?v=1"></script>
+</body>
+</html>
